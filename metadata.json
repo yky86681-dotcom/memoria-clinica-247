@@ -1,0 +1,6 @@
+{
+  "name": "Memoria Clínica 24/7: Carrera Completa",
+  "description": "Memoria externa de consulta rápida para estudiantes de Enfermería y Ciencias de la Salud en Latinoamérica (1º a 10º semestre).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
